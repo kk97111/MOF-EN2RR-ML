@@ -1,0 +1,8 @@
+# Versions used to verify this repository end to end (Python 3.12).
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.8.0
+xgboost==3.3.0
+matplotlib==3.11.2
+pillow==13.0.0
